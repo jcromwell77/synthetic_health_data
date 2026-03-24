@@ -9,7 +9,7 @@ from generate_health_data import generate_health
 # Variables to be updated by the user before running.
 patients_to_create=10000
 health_start_year_to_create=2014
-health_end_year_to_create=2024
+health_end_year_to_create=2015
 
 # The main function that is used to pass the variables to the child programs.
 def main():
